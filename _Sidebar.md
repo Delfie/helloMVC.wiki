@@ -1,1 +1,1 @@
-sidebar test
+https://github.com/Delfie/helloMVC/wiki#register
